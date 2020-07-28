@@ -13,8 +13,8 @@ Following are the Actor which plays important part in project:
 ### 4. Player
     Player will be part of Teams.
 
-### 5. MatchSchedule
-    Match Schedule will be the time when match will be played.  (data and time)
+### 5. Match
+    Match will be the played between 2 teams and time.  (data and time)
 ### 6. MatchDetails
     MatchDetails will have the match winner and overall details about match.
 
@@ -35,7 +35,8 @@ Following are the Actor which plays important part in project:
     MatchUserTeamScore will store point of user which User earned in one single Match, This will help to track User journey and plot graph and  
     some more data. 
 
-
+### 12. Squad
+    Each team will have fix squad of player, User can select member from provided squad only
 
 
 
