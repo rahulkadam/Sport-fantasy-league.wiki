@@ -16,7 +16,7 @@
          6. dot balls (1 runs per dot)
       2. batting
          1. Runs.  (1 point for 1 runs)
-         2. Strike Rate. (100 nothing , 120 + 10 , 140+ 15 , 170+ )
+         2. Strike Rate. (100 nothing , 120 + 10 , 140+ 15 , 170+ ) applies when runs > 20 
          3. 4's. (1 point for each fours)
          4. 6's.  (2 point for six)
          5. Bonus on 30/50/100.  (5 point for 30 , 10 point for 50, 20 point for 100)
