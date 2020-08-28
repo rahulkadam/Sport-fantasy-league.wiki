@@ -11,12 +11,16 @@
          1. wickets
          2. economy
          3. maiden over
+         4. Bonus on 3/4/5 wicket
+         5. negative on Economy Rate rate > 10 (-10 points)
       2. batting
          1. Runs
          2. Strike Rate
          3. 4's
          4. 6's
          5. Bonus on 30/50/100
+         6. negative on duck/0
+         7. negative on Strike rate < 100  (-5 points)
       3. fielding
          1. catches
          2. runout
