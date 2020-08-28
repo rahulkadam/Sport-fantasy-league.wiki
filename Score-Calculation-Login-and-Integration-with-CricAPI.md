@@ -10,7 +10,7 @@
       1. Bowling
          1. wickets.  (10 per wicket)
          2. economy.  (less than 4 , 10 bonus. , greater than 10 (-10))
-         3. maiden over. 
+         3. maiden over. (5 point per maiden over)
          4. Bonus on 3/4/5 wicket. (10 for 3, 15 for 4, 20 for 5+)
          5. negative on Economy Rate rate > 10 (-10 points)
          6. dot balls (1 runs per dot)
