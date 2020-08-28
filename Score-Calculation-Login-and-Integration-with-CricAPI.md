@@ -8,7 +8,7 @@
    d. calculate points also
    5. score  calculate attribute
       1. Bowling
-         1. wickets.  (10 per wicket)
+         1. wickets.  (15 per wicket)
          2. economy.  (less than 4 , 20 bonus. , 4-5 15 bonus, less than 6 10 bonus,  greater than 10 (-10))) applies when over > 2
          3. maiden over. (10 point per maiden over)
          4. Bonus on 3/4/5 wicket. (10 for 3, 15 for 4, 20 for 5+)
